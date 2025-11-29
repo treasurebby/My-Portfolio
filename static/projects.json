@@ -1,0 +1,14 @@
+[
+    {
+        "title": "FoodieExpress (2025)",
+        "year": "2025",
+        "desc": "Campus food delivery app. FastAPI backend, Flutter frontend, Firebase auth for students/vendors/riders. Handles real-time orders & payments.",
+        "link": "https://github.com/yourusername/foodieexpress"
+    },
+    {
+        "title": "Vendor Dashboard (2025)",
+        "year": "2025",
+        "desc": "React Native vendor tools: menu uploads, earnings tracking. Integrated with PostgreSQL for scalable ops.",
+        "link": "https://github.com/yourusername/vendor-dash"
+    }
+]

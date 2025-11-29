@@ -1,0 +1,84 @@
+body {
+    background: #000;
+    color: #00ff00;
+    font-family: 'Courier New', monospace;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+.terminal {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1,
+h2 {
+    color: #00ff00;
+}
+
+h1 {
+    font-size: 1.5em;
+}
+
+h2 {
+    font-size: 1.2em;
+    margin-top: 2em;
+}
+
+p,
+li {
+    margin: 0.5em 0;
+}
+
+ul {
+    padding-left: 1em;
+}
+
+a {
+    color: #00ff00;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #ffff00;
+}
+
+.prompt {
+    font-family: 'Courier New', monospace;
+    margin: 1em 0;
+    white-space: pre;
+}
+
+.cursor {
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    50% {
+        opacity: 1;
+    }
+
+    51%,
+    100% {
+        opacity: 0;
+    }
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #333;
+    margin: 2em 0;
+}
+
+#projects-list {
+    margin-top: 1em;
+}
+
+.project {
+    margin: 1em 0;
+    border-left: 2px solid #00ff00;
+    padding-left: 1em;
+}
